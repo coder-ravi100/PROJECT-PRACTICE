@@ -24,9 +24,6 @@ class Enrollment(models.Model):
 
     enrolled_at = models.DateTimeField(auto_now_add = True)
     is_active = models.BooleanField(default = True)
-
-    class Meta:
-        unique_together  = ['student','course']
     
     def __num__(self):
         return self.enrolled_at
